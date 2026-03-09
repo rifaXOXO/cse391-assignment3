@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+.container, .dashboard-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 400px;       
+    max-width: 95%;
+    margin: 80px auto;
+    box-sizing: border-box;
+}
+.dashboard-container {
+    width: 90%;
+    max-width: 1200px;
+    overflow-x: auto;  
+}
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: #0078d4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+button:hover {
+    background: #005fa3;
+}
+.edit-btn, .cancel-btn {
+    padding: 6px 10px;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+.edit-btn { background: orange; }
+.edit-btn:hover { background: #e69500; }
+
+.cancel-btn { background: red; }
+.cancel-btn:hover { background: #cc0000; }
+
+table, .dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    word-wrap: break-word;
+    min-width: 700px;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+th {
+    background: #0078d4;
+    color: white;
+}
+tr:hover {
+    background: #f1f1f1;
+}
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+.error {
+    color: red;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+@media (max-width: 700px) {
+    .container, .dashboard-container {
+        width: 95%;
+        padding: 20px;
+    }
+    input, select, button {
+        padding: 8px;
+        font-size: 0.95rem;
+    }
+    th, td {
+        padding: 8px;
+    }
+    .edit-btn, .cancel-btn {
+        padding: 4px 8px;
+        font-size: 0.8rem;
+    }
+}
